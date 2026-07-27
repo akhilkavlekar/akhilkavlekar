@@ -9,8 +9,6 @@
 
 ## 🌙 About Me
 
-💡 Just a boy with a laptop turning ideas into reality
-
 * 💻 Passionate about software development
 * 🚀 Currently building real-world projects
 * 🌱 Learning: React, Backend Development
